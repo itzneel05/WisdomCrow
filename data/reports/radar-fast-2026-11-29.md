@@ -1,6 +1,6 @@
 ---
 title: WisdomCrow Fast Report - 2026-11-29
-date: 2026-11-29T05:30:13Z
+date: 2026-11-29T15:00:43Z
 type: radar-report
 report_type: fast
 total_opportunities: 6
@@ -29,6 +29,10 @@ tags:
 
 ## ❓ Uncategorized
 
+- [Webz.io launches self-service dark web APIs with free monthly credits](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/)
+  - Confidence: 🟫 LOW
+  - _Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. _
+
 - [What Chasing the Holy Grail of Hacking Was Like](https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking)
   - Confidence: 🟫 LOW
   - _Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions abou_
@@ -44,7 +48,3 @@ tags:
 - [College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
   - Confidence: 🟫 LOW
   - _College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registra_
-
-- [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
-  - Confidence: 🟫 LOW
-  - _Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.  "A cyber attack targeting pC_
