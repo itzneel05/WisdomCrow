@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-05
-date: 2026-12-05T15:11:41Z
+date: 2026-12-05T23:49:15Z
 type: radar-report
 report_type: fast
-total_opportunities: 44
+total_opportunities: 48
 tags:
   - radar
   - fast
@@ -13,11 +13,11 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 44
+**Total opportunities:** 48
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 41 |
+| ❓ Uncategorized | 45 |
 | 💰 Bug Bounties | 2 |
 | 🎓 Free Certifications | 1 |
 
@@ -41,6 +41,22 @@ tags:
   - _<p>Cybersecurity is the field, and ethical hacking is one of its subdomains. See how offensive and defensive work compare, from daily tasks and tools to entry roles and first certifications. Then find_
 
 ## ❓ Uncategorized
+
+- [FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)
+  - Confidence: 🟫 LOW
+  - _Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Inves_
+
+- [OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
+  - Confidence: 🟫 LOW
+  - _Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during _
+
+- [Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/)
+  - Confidence: 🟫 LOW
+  - _Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]_
+
+- [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
+  - Confidence: 🟫 LOW
+  - _Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]_
 
 - [Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
   - Confidence: 🟫 LOW
