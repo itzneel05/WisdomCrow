@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-17
-date: 2026-12-17T04:35:31Z
+date: 2026-12-17T12:20:24Z
 type: radar-report
 report_type: fast
-total_opportunities: 78
+total_opportunities: 72
 tags:
   - radar
   - fast
@@ -13,14 +13,14 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 78
+**Total opportunities:** 72
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 65 |
+| ❓ Uncategorized | 57 |
 | 🎓 Free Certifications | 7 |
 | 🏰 CTF Competitions | 4 |
-| 💰 Bug Bounties | 1 |
+| 💰 Bug Bounties | 3 |
 | 📦 Open Source Tools | 1 |
 
 ## 🏰 CTF Competitions
@@ -47,12 +47,27 @@ tags:
 
 ## 💰 Bug Bounties
 
+- [What the CrowdRecon beta taught us](https://www.intigriti.com/blog/business-insights/what-the-crowdrecon-beta-taught-us)
+  - Confidence: 🟢 HIGH
+  - Tags: `bug_bounty`, `india_friendly`
+  - _In Beyond asset discovery, I demonstrated that researcher attention does not equal risk, but rather it provides context. That was the theory. Over the past 6 months, security teams in the CrowdRecon b_
+
+- [Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html)
+  - Confidence: 🟡 MEDIUM
+  - Tags: `bug_bounty`
+  - _Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.  The module gives applications a web i_
+
 - [Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)](https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/)
   - Confidence: 🟡 MEDIUM
   - Tags: `bug_bounty`
   - _<p>Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurit_
 
 ## 🎓 Free Certifications
+
+- [Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)](https://isc.sans.edu/diary/rss/33596)
+  - Confidence: 🟢 HIGH
+  - Tags: `free_cert`, `free_training`
+  - _<p>&#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu <a href="https://www.sans.edu/cyber-security-programs/bachelors-degree/">BACS</a> program&#x5d;</p>&#xd;_
 
 - [ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)](https://isc.sans.edu/diary/rss/33634)
   - Confidence: 🟢 HIGH
@@ -84,11 +99,6 @@ tags:
   - Tags: `free_cert`, `free_training`
   - _<p>I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say t_
 
-- ['SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365](https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365)
-  - Confidence: 🟢 HIGH
-  - Tags: `free_cert`, `free_training`
-  - _Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more._
-
 ## 📦 Open Source Tools
 
 - [Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak](https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak)
@@ -97,6 +107,34 @@ tags:
   - _<p style="direction: ltr;"><span style="font-size: undefined;"><em>If you already test networks with </em></span><a href="/products/metasploit" target="_self"><span style="font-size: undefined;"><em>M_
 
 ## ❓ Uncategorized
+
+- [Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
+  - Confidence: 🟫 LOW
+  - _A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.  The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path tr_
+
+- [Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)
+  - Confidence: 🟫 LOW
+  - _Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.  Files copied from the _
+
+- [Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing](https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html)
+  - Confidence: 🟫 LOW
+  - _Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emira_
+
+- [Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)
+  - Confidence: 🟫 LOW
+  - _Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday._
+
+- [To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)
+  - Confidence: 🟫 LOW
+  - _The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.  The security release, per the PHP Foundation, is scheduled for Decembe_
+
+- [New GhostBroker Android malware uses 133 exploits to root devices](https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/)
+  - Confidence: 🟫 LOW
+  - _A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]_
+
+- [Microsoft: Windows IIS2Bleed flaw now exploited in attacks](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/)
+  - Confidence: 🟫 LOW
+  - _Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]_
 
 - [US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
   - Confidence: 🟫 LOW
@@ -297,63 +335,3 @@ tags:
 - [CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/)
   - Confidence: 🟫 LOW
   - _The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthe_
-
-- [Aurascape Raises $55 Million in Series B Funding](https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/)
-  - Confidence: 🟫 LOW
-  - _<p>The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide.</p> <p>The post <a href="https://www.securityweek.com/aurascape-raises-55-million-in-s_
-
-- [Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round](https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/)
-  - Confidence: 🟫 LOW
-  - _<p>Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.</p> <p>The post <a href="https://www.securityweek.com/doppel-hits-1-25-billion-valuation-_
-
-- [Critical VMware vCenter Flaw Exploited in AI-Assisted Attack](https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/)
-  - Confidence: 🟫 LOW
-  - _<p>A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure.</p> <p>The post <a href="https://www.securityweek.com/critical-vmware-vcenter_
-
-- [RADCOM Neura automates network troubleshooting with packet-level analysis](https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/)
-  - Confidence: 🟫 LOW
-  - _<p>RADCOM hasn announced that RADCOM Neura, its agentic AI suite for telecom operators, is introducing Automated End-to-End Root Cause Analysis (RCA), helping operators cut investigation time, turn a _
-
-- [Unapproved AI commands wipe directories, drop databases and overwrite shared code](https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/)
-  - Confidence: 🟫 LOW
-  - _<p>AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to_
-
-- [Cyberattack attribution has a consistency problem](https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/)
-  - Confidence: 🟫 LOW
-  - _<p>Companies that investigate who is behind cyberattacks have settled on similar rules for weighing evidence, while their labels, scoring methods and frameworks still differ enough to make one vendor&_
-
-- [How to secure employee-built AI apps without banning them](https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/)
-  - Confidence: 🟫 LOW
-  - _<p>In this Help Net Security video, Joshua Crumbaugh, CEO of PhishFirewall, discusses how to secure employee-built AI apps. He starts with an app made by a vice president who was not a software develo_
-
-- [One in ten chats with Google’s AI is about work, and your security team may not know](https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/)
-  - Confidence: 🟫 LOW
-  - _<p>Google sorted 60 million interactions with its AI tools by the kind of task people brought to them, and some of those tasks came straight from the office. People worked on contract paperwork, finan_
-
-- [0security: Open-source AI security agents](https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/)
-  - Confidence: 🟫 LOW
-  - _<p>0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them. Before you read a scan report_
-
-- [Three things a CISO should do when an AI agent goes live in 30 days](https://www.helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs/)
-  - Confidence: 🟫 LOW
-  - _<p>Greg Frank, Chief Scientist of Mace AI, explains what security leaders should do before an AI agent goes live. He starts with three steps: list everything the agent can reach, put limits outside th_
-
-- [Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails](https://www.helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails/)
-  - Confidence: 🟫 LOW
-  - _<p>Artificial intelligence is changing how software gets built. AI coding agents can now write code, install software, execute commands, and modify applications with increasingly limited human interve_
-
-- [LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny](https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses)
-  - Confidence: 🟫 LOW
-  - _Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations._
-
-- [Self-Spreading NemesIIS Worm Targeting Vulnerable Servers](https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers)
-  - Confidence: 🟫 LOW
-  - _AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation._
-
-- [Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain](https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain)
-  - Confidence: 🟫 LOW
-  - _Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations._
-
-- [Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem)
-  - Confidence: 🟫 LOW
-  - _The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research._
