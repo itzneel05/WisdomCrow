@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-17
-date: 2026-12-17T12:20:24Z
+date: 2026-12-17T21:47:32Z
 type: radar-report
 report_type: fast
-total_opportunities: 72
+total_opportunities: 68
 tags:
   - radar
   - fast
@@ -13,32 +13,17 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 72
+**Total opportunities:** 68
 
 | Category | Count |
 |----------|-------|
 | ❓ Uncategorized | 57 |
-| 🎓 Free Certifications | 7 |
-| 🏰 CTF Competitions | 4 |
-| 💰 Bug Bounties | 3 |
+| 🎓 Free Certifications | 5 |
+| 💰 Bug Bounties | 4 |
+| 🏰 CTF Competitions | 1 |
 | 📦 Open Source Tools | 1 |
 
 ## 🏰 CTF Competitions
-
-- [QUESTCON CTF 2027](https://ctftime.org/event/3545)
-  - Confidence: 🟢 HIGH
-  - Tags: `ctf`
-  - _Name: QUESTCON CTF 2027 (an <a href="/ctf/1001">QUESTCON</a> event.)<br /> Date: Jan. 23, 2027, 4:30 a.m. &mdash; 24 Jan. 2027, 04:30 UTC &nbsp;<a href="/event/3545.ics">[add to calendar]</a><br /> Fo_
-
-- [Entropy CTF](https://ctftime.org/event/3544)
-  - Confidence: 🟢 HIGH
-  - Tags: `ctf`
-  - _Name: Entropy CTF (an <a href="/ctf/1793">Entropy CTF</a> event.)<br /> Date: Jan. 16, 2027, noon &mdash; 17 Jan. 2027, 12:00 UTC &nbsp;<a href="/event/3544.ics">[add to calendar]</a><br /> Format: Je_
-
-- [Sherlock'd CTF 2026 Qualifiers](https://ctftime.org/event/3543)
-  - Confidence: 🟢 HIGH
-  - Tags: `ctf`
-  - _Name: Sherlock'd CTF 2026 Qualifiers (an <a href="/ctf/1791">Sherlock'd</a> event.)<br /> Date: Dec. 20, 2026, 4:30 a.m. &mdash; 20 Dec. 2026, 16:30 UTC &nbsp;<a href="/event/3543.ics">[add to calenda_
 
 - [Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks](https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks)
   - Confidence: 🟡 MEDIUM
@@ -46,6 +31,11 @@ tags:
   - _Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections._
 
 ## 💰 Bug Bounties
+
+- [What damage can you do with response header injection?](https://portswigger.net/research/response-header-injection)
+  - Confidence: 🟢 HIGH
+  - Tags: `bug_bounty`
+  - _A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant_
 
 - [What the CrowdRecon beta taught us](https://www.intigriti.com/blog/business-insights/what-the-crowdrecon-beta-taught-us)
   - Confidence: 🟢 HIGH
@@ -89,16 +79,6 @@ tags:
   - Tags: `free_cert`, `free_training`
   - _Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control_
 
-- [ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)](https://isc.sans.edu/diary/rss/33630)
-  - Confidence: 🟢 HIGH
-  - Tags: `free_cert`, `free_training`, `india_friendly`
-  - _(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License._
-
-- [Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)](https://isc.sans.edu/diary/rss/33632)
-  - Confidence: 🟢 HIGH
-  - Tags: `free_cert`, `free_training`
-  - _<p>I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say t_
-
 ## 📦 Open Source Tools
 
 - [Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak](https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak)
@@ -107,6 +87,78 @@ tags:
   - _<p style="direction: ltr;"><span style="font-size: undefined;"><em>If you already test networks with </em></span><a href="/products/metasploit" target="_self"><span style="font-size: undefined;"><em>M_
 
 ## ❓ Uncategorized
+
+- [Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html)
+  - Confidence: 🟫 LOW
+  - _Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.  The_
+
+- [When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html)
+  - Confidence: 🟫 LOW
+  - _AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it_
+
+- [Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
+  - Confidence: 🟫 LOW
+  - _Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).  "It serves malicious JavaScript from the genu_
+
+- [Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html)
+  - Confidence: 🟫 LOW
+  - _A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.  Researchers at the U_
+
+- [AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)
+  - Confidence: 🟫 LOW
+  - _A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.  Its author says it is mostly the work of an A_
+
+- [AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html)
+  - Confidence: 🟫 LOW
+  - _Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their arti_
+
+- [PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html)
+  - Confidence: 🟫 LOW
+  - _The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 20_
+
+- [ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html)
+  - Confidence: 🟫 LOW
+  - _How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI i_
+
+- [Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)
+  - Confidence: 🟫 LOW
+  - _A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.  One privately reported exploit, reproduced by _
+
+- [Microsoft: Users may need to reinstall Windows to fix update failures](https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/)
+  - Confidence: 🟫 LOW
+  - _Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]_
+
+- [TikTok fined $2 bilion in Europe over addictive design](https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/)
+  - Confidence: 🟫 LOW
+  - _The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects user_
+
+- [Hackers now exploit max-severity SAP NetWeaver flaw in attacks](https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/)
+  - Confidence: 🟫 LOW
+  - _Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]_
+
+- [NemesIIS exploitation: From reconnaissance to ransomware](https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/)
+  - Confidence: 🟫 LOW
+  - _NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can invest_
+
+- [FTC seeks $1 billion Google settlement over children’s Gemini privacy](https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/)
+  - Confidence: 🟫 LOW
+  - _The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]_
+
+- [PHP fixes two critical RCE flaws in Apache mod_php](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/)
+  - Confidence: 🟫 LOW
+  - _The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web serv_
+
+- [Germany sends Android device alerts to Keenadu malware victims](https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/)
+  - Confidence: 🟫 LOW
+  - _Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devi_
+
+- [Redis suffers security breach exposing customer database backups](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/)
+  - Confidence: 🟫 LOW
+  - _Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]_
+
+- [Booking.com warns of third-party breach exposing ID verification data](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
+  - Confidence: 🟫 LOW
+  - _Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [..._
 
 - [Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
   - Confidence: 🟫 LOW
@@ -263,75 +315,3 @@ tags:
 - [Luxury watchmaker OMEGA discloses data breach impacting customers](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)
   - Confidence: 🟫 LOW
   - _Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]_
-
-- [Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html)
-  - Confidence: 🟫 LOW
-  - _Threat actors compromised "zotero-mcp-server," a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. _
-
-- [CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html)
-  - Confidence: 🟫 LOW
-  - _The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (_
-
-- [24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login](https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html)
-  - Confidence: 🟫 LOW
-  - _A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.  Oracle fixed the flaw ye_
-
-- [New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html)
-  - Confidence: 🟫 LOW
-  - _A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper w_
-
-- [Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
-  - Confidence: 🟫 LOW
-  - _Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.  The vulnerability in question is CVE-2_
-
-- [GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html)
-  - Confidence: 🟫 LOW
-  - _GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl _
-
-- [Rebuild the planet](https://thehackernews.com/2026/12/rebuild-planet.html)
-  - Confidence: 🟫 LOW
-  - _For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.  I hope I’m not making that mistake again right now.  Ev_
-
-- [Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html)
-  - Confidence: 🟫 LOW
-  - _An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.  Two of those workflows reached _
-
-- [New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html)
-  - Confidence: 🟫 LOW
-  - _Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.  The backdoor, according to Bitdefender, has been dete_
-
-- [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
-  - Confidence: 🟫 LOW
-  - _The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Secur_
-
-- [Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks](https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/)
-  - Confidence: 🟫 LOW
-  - _A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]_
-
-- [Insurance giant MetLife discloses breach of groups benefits portals](https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/)
-  - Confidence: 🟫 LOW
-  - _MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]_
-
-- [CISA: Ransomware gangs now exploiting VMware auth bypass flaw](https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/)
-  - Confidence: 🟫 LOW
-  - _Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]_
-
-- [Allstate blames service disruptions on AI-driven cyberattacks](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/)
-  - Confidence: 🟫 LOW
-  - _Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on "artificial intelligence-driven cyberattacks." [._
-
-- [Microsoft fixes Windows Hello issues caused by December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/)
-  - Confidence: 🟫 LOW
-  - _Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]_
-
-- [Webinar: How browser-based attacks bypass traditional security defenses](https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/)
-  - Confidence: 🟫 LOW
-  - _Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, _
-
-- [The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure](https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/)
-  - Confidence: 🟫 LOW
-  - _As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulne_
-
-- [CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/)
-  - Confidence: 🟫 LOW
-  - _The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthe_
