@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-18
-date: 2026-12-18T03:52:31Z
+date: 2026-12-18T11:58:28Z
 type: radar-report
 report_type: fast
-total_opportunities: 57
+total_opportunities: 66
 tags:
   - radar
   - fast
@@ -13,13 +13,13 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 57
+**Total opportunities:** 66
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 45 |
-| 🎓 Free Certifications | 7 |
-| 💰 Bug Bounties | 3 |
+| ❓ Uncategorized | 54 |
+| 🎓 Free Certifications | 6 |
+| 💰 Bug Bounties | 4 |
 | 🏰 CTF Competitions | 1 |
 | 📦 Open Source Tools | 1 |
 
@@ -41,6 +41,11 @@ tags:
   - Confidence: 🟢 HIGH
   - Tags: `bug_bounty`, `india_friendly`
   - _In Beyond asset discovery, I demonstrated that researcher attention does not equal risk, but rather it provides context. That was the theory. Over the past 6 months, security teams in the CrowdRecon b_
+
+- [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
+  - Confidence: 🟡 MEDIUM
+  - Tags: `bug_bounty`
+  - _SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.  The vulnerability, _
 
 - [Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html)
   - Confidence: 🟡 MEDIUM
@@ -79,11 +84,6 @@ tags:
   - Tags: `free_cert`, `free_training`
   - _<p>&#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu <a href="https://www.sans.edu/cyber-security-programs/bachelors-degree/">BACS</a> program&#x5d;</p>&#xd;_
 
-- [ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)](https://isc.sans.edu/diary/rss/33634)
-  - Confidence: 🟢 HIGH
-  - Tags: `free_cert`, `free_training`, `india_friendly`
-  - _(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License._
-
 ## 📦 Open Source Tools
 
 - [vixeraxnnxnx/nikke-goddess-victory-deployment](https://github.com/vixeraxnnxnx/nikke-goddess-victory-deployment)
@@ -92,6 +92,46 @@ tags:
   - _Command Nikke squads in third-person cover shooter battles on Windows._
 
 ## ❓ Uncategorized
+
+- [Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html)
+  - Confidence: 🟫 LOW
+  - _Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could_
+
+- [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
+  - Confidence: 🟫 LOW
+  - _ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.  Tracked _
+
+- [Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html)
+  - Confidence: 🟫 LOW
+  - _Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week.  Both are high-sev_
+
+- [1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)
+  - Confidence: 🟫 LOW
+  - _An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the passwor_
+
+- [CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
+  - Confidence: 🟫 LOW
+  - _The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp_
+
+- [Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html)
+  - Confidence: 🟫 LOW
+  - _The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.  Two of the most serious_
+
+- [1Password links November security breach to fake job interview](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/)
+  - Confidence: 🟫 LOW
+  - _1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]_
+
+- [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/)
+  - Confidence: 🟫 LOW
+  - _SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]_
+
+- [Deloitte data breach exposed info of nearly 390,000 employees](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
+  - Confidence: 🟫 LOW
+  - _Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]_
+
+- [New Barracuda ESG vulnerability exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/)
+  - Confidence: 🟫 LOW
+  - _Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]_
 
 - [Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)](https://isc.sans.edu/diary/rss/33636)
   - Confidence: 🟫 LOW
@@ -268,7 +308,3 @@ tags:
 - [Microsoft: Windows IIS2Bleed flaw now exploited in attacks](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/)
   - Confidence: 🟫 LOW
   - _Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]_
-
-- [US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
-  - Confidence: 🟫 LOW
-  - _The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerab_
