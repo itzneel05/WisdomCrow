@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-18
-date: 2026-12-18T17:29:17Z
+date: 2026-12-18T21:34:48Z
 type: radar-report
 report_type: fast
-total_opportunities: 60
+total_opportunities: 68
 tags:
   - radar
   - fast
@@ -13,17 +13,37 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 60
+**Total opportunities:** 68
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 51 |
+| ❓ Uncategorized | 55 |
+| 🏰 CTF Competitions | 5 |
 | 🎓 Free Certifications | 5 |
 | 💰 Bug Bounties | 2 |
-| 🏰 CTF Competitions | 1 |
 | 📦 Open Source Tools | 1 |
 
 ## 🏰 CTF Competitions
+
+- [OmniCTF 2027 Finals](https://ctftime.org/event/3535)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: OmniCTF 2027 Finals (an <a href="/ctf/1412">OmniCTF</a> event.)<br /> Date: Aug. 21, 2027, 6 a.m. &mdash; 21 Aug. 2027, 15:00 UTC &nbsp;<a href="/event/3535.ics">[add to calendar]</a><br /> Form_
+
+- [OmniCTF 2027 Quals](https://ctftime.org/event/3534)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: OmniCTF 2027 Quals (an <a href="/ctf/1412">OmniCTF</a> event.)<br /> Date: July 2, 2027, 3 p.m. &mdash; 04 July 2027, 15:00 UTC &nbsp;<a href="/event/3534.ics">[add to calendar]</a><br /> Format_
+
+- [Operacion Carbon 2026](https://ctftime.org/event/3540)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: Operacion Carbon 2026 (an <a href="/ctf/1777">El Hacker Etico AI Labs: Operacion Carbon</a> event.)<br /> Date: Dec. 25, 2026, 8 a.m. &mdash; 27 Dec. 2026, 22:59 UTC &nbsp;<a href="/event/3540.i_
+
+- [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
+  - Confidence: 🟡 MEDIUM
+  - Tags: `ctf`, `india_friendly`
+  - _Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening s_
 
 - [Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)](https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/)
   - Confidence: 🟡 MEDIUM
@@ -77,6 +97,22 @@ tags:
   - _Command Nikke squads in third-person cover shooter battles on Windows._
 
 ## ❓ Uncategorized
+
+- [New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
+  - Confidence: 🟫 LOW
+  - _ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMI_
+
+- [Side-channel attack could leak 1Password vault data to any site](https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/)
+  - Confidence: 🟫 LOW
+  - _A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is_
+
+- [Polish energy giants hit by cyberattacks disrupting gas station sales](https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/)
+  - Confidence: 🟫 LOW
+  - _Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]_
+
+- [FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/)
+  - Confidence: 🟫 LOW
+  - _Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hour_
 
 - [How to Prove Your AI Guardrails Stop Real Attacks](https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html)
   - Confidence: 🟫 LOW
