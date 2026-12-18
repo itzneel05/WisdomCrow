@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-18
-date: 2026-12-18T11:58:28Z
+date: 2026-12-18T17:29:17Z
 type: radar-report
 report_type: fast
-total_opportunities: 66
+total_opportunities: 60
 tags:
   - radar
   - fast
@@ -13,13 +13,13 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 66
+**Total opportunities:** 60
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 54 |
-| 🎓 Free Certifications | 6 |
-| 💰 Bug Bounties | 4 |
+| ❓ Uncategorized | 51 |
+| 🎓 Free Certifications | 5 |
+| 💰 Bug Bounties | 2 |
 | 🏰 CTF Competitions | 1 |
 | 📦 Open Source Tools | 1 |
 
@@ -37,20 +37,10 @@ tags:
   - Tags: `bug_bounty`
   - _A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant_
 
-- [What the CrowdRecon beta taught us](https://www.intigriti.com/blog/business-insights/what-the-crowdrecon-beta-taught-us)
-  - Confidence: 🟢 HIGH
-  - Tags: `bug_bounty`, `india_friendly`
-  - _In Beyond asset discovery, I demonstrated that researcher attention does not equal risk, but rather it provides context. That was the theory. Over the past 6 months, security teams in the CrowdRecon b_
-
 - [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
   - Confidence: 🟡 MEDIUM
   - Tags: `bug_bounty`
   - _SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.  The vulnerability, _
-
-- [Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html)
-  - Confidence: 🟡 MEDIUM
-  - Tags: `bug_bounty`
-  - _Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.  The module gives applications a web i_
 
 ## 🎓 Free Certifications
 
@@ -79,11 +69,6 @@ tags:
   - Tags: `free_cert`, `free_training`
   - _<p>A code-injection flaw in classic ASP.NET on the .NET Framework can let an unauthenticated remote attacker execute code on an IIS server with a crafted HTTP request. Microsoft released a fix on Dece_
 
-- [Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)](https://isc.sans.edu/diary/rss/33596)
-  - Confidence: 🟢 HIGH
-  - Tags: `free_cert`, `free_training`
-  - _<p>&#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu <a href="https://www.sans.edu/cyber-security-programs/bachelors-degree/">BACS</a> program&#x5d;</p>&#xd;_
-
 ## 📦 Open Source Tools
 
 - [vixeraxnnxnx/nikke-goddess-victory-deployment](https://github.com/vixeraxnnxnx/nikke-goddess-victory-deployment)
@@ -92,6 +77,22 @@ tags:
   - _Command Nikke squads in third-person cover shooter battles on Windows._
 
 ## ❓ Uncategorized
+
+- [How to Prove Your AI Guardrails Stop Real Attacks](https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html)
+  - Confidence: 🟫 LOW
+  - _Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.  The controls arou_
+
+- [Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html)
+  - Confidence: 🟫 LOW
+  - _A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.  It's assessed that the goa_
+
+- [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
+  - Confidence: 🟫 LOW
+  - _Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the proje_
+
+- [Chatbots Are Your Frontline and Your Biggest Risk](https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/)
+  - Confidence: 🟫 LOW
+  - _AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automa_
 
 - [Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html)
   - Confidence: 🟫 LOW
@@ -280,31 +281,3 @@ tags:
 - [Booking.com warns of third-party breach exposing ID verification data](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
   - Confidence: 🟫 LOW
   - _Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [..._
-
-- [Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
-  - Confidence: 🟫 LOW
-  - _A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.  The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path tr_
-
-- [Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)
-  - Confidence: 🟫 LOW
-  - _Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.  Files copied from the _
-
-- [Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing](https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html)
-  - Confidence: 🟫 LOW
-  - _Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emira_
-
-- [Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)
-  - Confidence: 🟫 LOW
-  - _Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday._
-
-- [To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)
-  - Confidence: 🟫 LOW
-  - _The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.  The security release, per the PHP Foundation, is scheduled for Decembe_
-
-- [New GhostBroker Android malware uses 133 exploits to root devices](https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/)
-  - Confidence: 🟫 LOW
-  - _A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]_
-
-- [Microsoft: Windows IIS2Bleed flaw now exploited in attacks](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/)
-  - Confidence: 🟫 LOW
-  - _Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]_
