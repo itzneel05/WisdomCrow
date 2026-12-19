@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-19
-date: 2026-12-19T16:30:42Z
+date: 2026-12-19T20:52:54Z
 type: radar-report
 report_type: fast
-total_opportunities: 46
+total_opportunities: 49
 tags:
   - radar
   - fast
@@ -13,17 +13,47 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 46
+**Total opportunities:** 49
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 37 |
-| 🏰 CTF Competitions | 5 |
+| ❓ Uncategorized | 34 |
+| 🏰 CTF Competitions | 11 |
 | 🎓 Free Certifications | 2 |
 | 🎮 Arcade & Gamified Events | 1 |
 | 📦 Open Source Tools | 1 |
 
 ## 🏰 CTF Competitions
+
+- [HackDay 2027 - Finale](https://ctftime.org/event/3539)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: HackDay 2027 - Finale (an <a href="/ctf/1060">HackDayCTF</a> event.)<br /> Date: March 12, 2027, 7 p.m. &mdash; 13 March 2027, 19:00 UTC &nbsp;<a href="/event/3539.ics">[add to calendar]</a><br _
+
+- [GCC CTF 2027](https://ctftime.org/event/3550)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: GCC CTF 2027 (an <a href="/ctf/1062">GCC CTF</a> event.)<br /> Date: Feb. 20, 2027, 8 p.m. &mdash; 21 Feb. 2027, 06:00 UTC &nbsp;<a href="/event/3550.ics">[add to calendar]</a><br /> Format: Jeo_
+
+- [HackDay 2027 - Qualifications](https://ctftime.org/event/3538)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: HackDay 2027 - Qualifications (an <a href="/ctf/1060">HackDayCTF</a> event.)<br /> Date: Jan. 29, 2027, 7 p.m. &mdash; 31 Jan. 2027, 19:00 UTC &nbsp;<a href="/event/3538.ics">[add to calendar]</_
+
+- [Black Owl 2027 - Parcours initié](https://ctftime.org/event/3546)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`, `india_friendly`
+  - _Name: Black Owl 2027 - Parcours initié (an <a href="/ctf/1798">Black Owl</a> event.)<br /> Date: Jan. 16, 2027, 12:30 p.m. &mdash; 16 Jan. 2027, 16:30 UTC &nbsp;<a href="/event/3546.ics">[add to calen_
+
+- [AutoReply CTF 2026](https://ctftime.org/event/3547)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: AutoReply CTF 2026 (an <a href="/ctf/1794">AutoReply CTF</a> event.)<br /> Date: Dec. 28, 2026, 9 a.m. &mdash; 29 Dec. 2026, 09:00 UTC &nbsp;<a href="/event/3547.ics">[add to calendar]</a><br />_
+
+- [BYPASS CTF 2026–27 Qualifiers](https://ctftime.org/event/3548)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: BYPASS CTF 2026–27 Qualifiers (an <a href="/ctf/1471">BYPASS CTF</a> event.)<br /> Date: Dec. 26, 2026, 5 a.m. &mdash; 27 Dec. 2026, 17:00 UTC &nbsp;<a href="/event/3548.ics">[add to calendar]</_
 
 - [OmniCTF 2027 Finals](https://ctftime.org/event/3535)
   - Confidence: 🟢 HIGH
@@ -76,6 +106,10 @@ tags:
   - Tags: `open_source`
 
 ## ❓ Uncategorized
+
+- [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+  - Confidence: 🟫 LOW
+  - _Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Cod_
 
 - [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
   - Confidence: 🟫 LOW
@@ -208,19 +242,3 @@ tags:
 - [FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/)
   - Confidence: 🟫 LOW
   - _Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hour_
-
-- [How to Prove Your AI Guardrails Stop Real Attacks](https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html)
-  - Confidence: 🟫 LOW
-  - _Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.  The controls arou_
-
-- [Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html)
-  - Confidence: 🟫 LOW
-  - _A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.  It's assessed that the goa_
-
-- [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
-  - Confidence: 🟫 LOW
-  - _Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the proje_
-
-- [Chatbots Are Your Frontline and Your Biggest Risk](https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/)
-  - Confidence: 🟫 LOW
-  - _AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automa_
