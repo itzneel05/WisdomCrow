@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-19
-date: 2026-12-19T03:47:48Z
+date: 2026-12-19T11:28:49Z
 type: radar-report
 report_type: fast
-total_opportunities: 54
+total_opportunities: 55
 tags:
   - radar
   - fast
@@ -13,13 +13,13 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 54
+**Total opportunities:** 55
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 43 |
+| ❓ Uncategorized | 45 |
 | 🏰 CTF Competitions | 5 |
-| 🎓 Free Certifications | 3 |
+| 🎓 Free Certifications | 2 |
 | 🎮 Arcade & Gamified Events | 1 |
 | 💰 Bug Bounties | 1 |
 | 📦 Open Source Tools | 1 |
@@ -70,11 +70,6 @@ tags:
   - Tags: `free_cert`, `free_training`, `india_friendly`
   - _Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog._
 
-- [ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)](https://isc.sans.edu/diary/rss/33640)
-  - Confidence: 🟢 HIGH
-  - Tags: `free_cert`, `free_training`, `india_friendly`
-  - _(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License._
-
 ## 🎮 Arcade & Gamified Events
 
 - [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
@@ -89,6 +84,18 @@ tags:
   - Tags: `open_source`
 
 ## ❓ Uncategorized
+
+- [Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html)
+  - Confidence: 🟫 LOW
+  - _The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (_
+
+- [Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html)
+  - Confidence: 🟫 LOW
+  - _Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.  "T_
+
+- [Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)
+  - Confidence: 🟫 LOW
+  - _A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.  The result sh_
 
 - [SonicWall Fixes SMA 1000 Flaw After Suspected Attacks](https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/)
   - Confidence: 🟫 LOW
@@ -257,7 +264,3 @@ tags:
 - [New Barracuda ESG vulnerability exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/)
   - Confidence: 🟫 LOW
   - _Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]_
-
-- [Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)](https://isc.sans.edu/diary/rss/33636)
-  - Confidence: 🟫 LOW
-  - _<p>If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get y_
