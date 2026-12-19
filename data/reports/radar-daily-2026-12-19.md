@@ -1,0 +1,216 @@
+---
+title: WisdomCrow Daily Report - 2026-12-19
+date: 2026-12-19T21:35:28Z
+type: radar-report
+report_type: daily
+total_opportunities: 43
+tags:
+  - radar
+  - daily
+---
+
+# WisdomCrow Daily Report
+
+## Summary
+
+**Total opportunities:** 43
+
+| Category | Count |
+|----------|-------|
+| ❓ Uncategorized | 32 |
+| 🏰 CTF Competitions | 7 |
+| 🎓 Free Certifications | 2 |
+| 🎮 Arcade & Gamified Events | 1 |
+| 📦 Open Source Tools | 1 |
+
+## 🏰 CTF Competitions
+
+- [HackDay 2027 - Finale](https://ctftime.org/event/3539)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: HackDay 2027 - Finale (an <a href="/ctf/1060">HackDayCTF</a> event.)<br /> Date: March 12, 2027, 7 p.m. &mdash; 13 March 2027, 19:00 UTC &nbsp;<a href="/event/3539.ics">[add to calendar]</a><br _
+
+- [GCC CTF 2027](https://ctftime.org/event/3550)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: GCC CTF 2027 (an <a href="/ctf/1062">GCC CTF</a> event.)<br /> Date: Feb. 20, 2027, 8 p.m. &mdash; 21 Feb. 2027, 06:00 UTC &nbsp;<a href="/event/3550.ics">[add to calendar]</a><br /> Format: Jeo_
+
+- [HackDay 2027 - Qualifications](https://ctftime.org/event/3538)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: HackDay 2027 - Qualifications (an <a href="/ctf/1060">HackDayCTF</a> event.)<br /> Date: Jan. 29, 2027, 7 p.m. &mdash; 31 Jan. 2027, 19:00 UTC &nbsp;<a href="/event/3538.ics">[add to calendar]</_
+
+- [Black Owl 2027 - Parcours initié](https://ctftime.org/event/3546)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`, `india_friendly`
+  - _Name: Black Owl 2027 - Parcours initié (an <a href="/ctf/1798">Black Owl</a> event.)<br /> Date: Jan. 16, 2027, 12:30 p.m. &mdash; 16 Jan. 2027, 16:30 UTC &nbsp;<a href="/event/3546.ics">[add to calen_
+
+- [AutoReply CTF 2026](https://ctftime.org/event/3547)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: AutoReply CTF 2026 (an <a href="/ctf/1794">AutoReply CTF</a> event.)<br /> Date: Dec. 28, 2026, 9 a.m. &mdash; 29 Dec. 2026, 09:00 UTC &nbsp;<a href="/event/3547.ics">[add to calendar]</a><br />_
+
+- [BYPASS CTF 2026–27 Qualifiers](https://ctftime.org/event/3548)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: BYPASS CTF 2026–27 Qualifiers (an <a href="/ctf/1471">BYPASS CTF</a> event.)<br /> Date: Dec. 26, 2026, 5 a.m. &mdash; 27 Dec. 2026, 17:00 UTC &nbsp;<a href="/event/3548.ics">[add to calendar]</_
+
+- [NIST wants forensic labs’ deepfake findings to stand up in court](https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/)
+  - Confidence: 🟡 MEDIUM
+  - Tags: `ctf`, `india_friendly`
+  - _<p>The U.S. National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the authenticity of_
+
+## 🎓 Free Certifications
+
+- [OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027](https://www.offsec.com/blog/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/)
+  - Confidence: 🟢 HIGH
+  - Tags: `free_cert`, `free_training`
+  - _<p>Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach</p> <p>The post <a href="https://www.offsec.com/blog/offsec-offers-free-monthly-lab_
+
+- [Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack)
+  - Confidence: 🟢 HIGH
+  - Tags: `free_cert`, `free_training`, `india_friendly`
+  - _Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog._
+
+## 🎮 Arcade & Gamified Events
+
+- [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
+  - Confidence: 🟡 MEDIUM
+  - Tags: `arcade`
+  - _Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]_
+
+## 📦 Open Source Tools
+
+- [Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA’s garak scanner straight from Metasploit](https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin)
+  - Confidence: 🟢 HIGH
+  - Tags: `open_source`
+
+## ❓ Uncategorized
+
+- [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/)
+  - Confidence: 🟫 LOW
+  - _<p>Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.</p> <p>The post <a href="https://www.securityweek.com/russian-jail_
+
+- [Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)
+  - Confidence: 🟫 LOW
+  - _<p>Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.</p> <p>The post <a href="https://www.securityweek.com/fresh-acronis-cpanel-ba_
+
+- [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+  - Confidence: 🟫 LOW
+  - _Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Cod_
+
+- [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
+  - Confidence: 🟫 LOW
+  - _Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]_
+
+- [GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware](https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/)
+  - Confidence: 🟫 LOW
+  - _Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Cod_
+
+- [Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html)
+  - Confidence: 🟫 LOW
+  - _The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (_
+
+- [Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html)
+  - Confidence: 🟫 LOW
+  - _Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.  "T_
+
+- [Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)
+  - Confidence: 🟫 LOW
+  - _A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.  The result sh_
+
+- [SonicWall Fixes SMA 1000 Flaw After Suspected Attacks](https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/)
+  - Confidence: 🟫 LOW
+  - _<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.</p> <p>The post <a href="https://www.securityweek.c_
+
+- [Barracuda Warns of Third Exploited ESG Vulnerability Since November](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/)
+  - Confidence: 🟫 LOW
+  - _<p>Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.</p> <p>The post <a href="https://www.securityweek.com/barracuda-warns-o_
+
+- [Second Anthropic-Found Drupal Flaw Comes Under Attack](https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/)
+  - Confidence: 🟫 LOW
+  - _<p>CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited.</p> <p>The post <a href="https://www.securityweek.com/second-anthropic-f_
+
+- [Critical Ping Identity Vulnerability Exploited in Attacks](https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/)
+  - Confidence: 🟫 LOW
+  - _<p>An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.</p> <p>The post <a href="https://www.securityweek.com/cri_
+
+- [Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks](https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/)
+  - Confidence: 🟫 LOW
+  - _<p>Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms.</p> <p>The post <a href="https://www.securityw_
+
+- [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)
+  - Confidence: 🟫 LOW
+  - _<p>An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.</p> <p>The post <a href="https://www.securityweek.com/microsoft-security-_
+
+- [Fake Job Interview Led to 1Password Data Breach](https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/)
+  - Confidence: 🟫 LOW
+  - _<p>A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.</p> <p>The post <a href="https://www.securityweek.com/fake-j_
+
+- [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/)
+  - Confidence: 🟫 LOW
+  - _<p>Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw.</p> <p>The post <a href="https://www.security_
+
+- [AI Used to Recover Shredded Documents](https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html)
+  - Confidence: 🟫 LOW
+  - _<p>This technology isn&#8217;t new, but now it&#8217;s <a href="https://archive.codenewsletter.ai/2132926162313920640">commonly available</a>:</p> <blockquote><p>6.3 astra can reconstruct shredded doc_
+
+- [Friday Squid Blogging: Two Hours of Squid](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html)
+  - Confidence: 🟫 LOW
+  - _<p>The Monterey Bay Aquarium has a <a href="https://www.youtube.com/watch?v=J2UyOTS3UCE">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p> <p>One _
+
+- [Booking.com discloses second breach this year, customers’ ID verification data exposed](https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/)
+  - Confidence: 🟫 LOW
+  - _<p>Data that Booking.com customers handed over to verify their identity may have been accessed by unauthorized third parties, the travel platform has warned some users. The incident happened at &#8220_
+
+- [Upwind positions itself for the next phase of AI security as the market consolidates](https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/)
+  - Confidence: 🟫 LOW
+  - _<p>The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology&#8217;_
+
+- [Cloaked phishing kit built for live vishing calls targets customers of some 40 banks](https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/)
+  - Confidence: 🟫 LOW
+  - _<p>Customers of some 40 US and UK banks are being targeted by a phishing kit that serves its pages only when a human operator approves the visitor. The kit has been spotted impersonating Chase, Wells _
+
+- [GitLab 19.7 adds safeguards for agent-driven software development](https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/)
+  - Confidence: 🟫 LOW
+  - _<p>GitLab has announced GitLab 19.7, which delivers more than 270 new capabilities that improve how teams build, secure, and release software at agent scale. New capabilities let teams govern the skil_
+
+- [Fiorano AI Shield detects malicious requests before they reach critical business systems](https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/)
+  - Confidence: 🟫 LOW
+  - _<p>Fiorano Software has announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications. Enterprises are adopting age_
+
+- [Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars](https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/)
+  - Confidence: 🟫 LOW
+  - _<p>A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers that included the Russ_
+
+- [Red Hat offers free readiness review to kick-start post-quantum migration](https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/)
+  - Confidence: 🟫 LOW
+  - _<p>Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting. This no-cost, expert-led engagement is designed to help organizations _
+
+- [Persona introduces spoken authorization to defend against phishing and injection attacks](https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/)
+  - Confidence: 🟫 LOW
+  - _<p>Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud _
+
+- [Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)](https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/)
+  - Confidence: 🟫 LOW
+  - _<p>A flaw (CVE-2026-151754) that lets unauthenticated attackers run commands on Barracuda Email Security Gateway (ESG) appliances through the devices&#8217; own log files has been exploited in the wil_
+
+- [Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall)
+  - Confidence: 🟫 LOW
+  - _The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions._
+
+- [LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다](https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean)
+  - Confidence: 🟫 LOW
+  - _한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다._
+
+- [Amid Increasing Attacks, Small Businesses Need More Government Support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support)
+  - Confidence: 🟫 LOW
+  - _The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk._
+
+- [Time to Ownership Is Your Largest Hidden Delay in Reducing Risk](https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk)
+  - Confidence: 🟫 LOW
+  - _If your team can't report time to ownership, you need to build that metric._
+
+- [Hackers Hit 2 Polish Energy Companies, Cause Disruption](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption)
+  - Confidence: 🟫 LOW
+  - _Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era._
