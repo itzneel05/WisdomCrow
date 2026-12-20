@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-20
-date: 2026-12-20T11:37:17Z
+date: 2026-12-20T16:47:57Z
 type: radar-report
 report_type: fast
-total_opportunities: 12
+total_opportunities: 11
 tags:
   - radar
   - fast
@@ -13,12 +13,12 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 12
+**Total opportunities:** 11
 
 | Category | Count |
 |----------|-------|
 | 🏰 CTF Competitions | 7 |
-| ❓ Uncategorized | 5 |
+| ❓ Uncategorized | 4 |
 
 ## 🏰 CTF Competitions
 
@@ -59,6 +59,10 @@ tags:
 
 ## ❓ Uncategorized
 
+- [Hacker sentenced for Russian-backed attacks on U.S. energy sector](https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/)
+  - Confidence: 🟫 LOW
+  - _A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States._
+
 - [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/)
   - Confidence: 🟫 LOW
   - _<p>Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.</p> <p>The post <a href="https://www.securityweek.com/russian-jail_
@@ -68,13 +72,5 @@ tags:
   - _<p>Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.</p> <p>The post <a href="https://www.securityweek.com/fresh-acronis-cpanel-ba_
 
 - [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
-  - Confidence: 🟫 LOW
-  - _Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Cod_
-
-- [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
-  - Confidence: 🟫 LOW
-  - _Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]_
-
-- [GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware](https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/)
   - Confidence: 🟫 LOW
   - _Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Cod_
