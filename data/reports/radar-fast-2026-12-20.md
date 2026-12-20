@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-20
-date: 2026-12-20T03:34:42Z
+date: 2026-12-20T11:37:17Z
 type: radar-report
 report_type: fast
-total_opportunities: 16
+total_opportunities: 12
 tags:
   - radar
   - fast
@@ -13,13 +13,12 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 16
+**Total opportunities:** 12
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 8 |
 | 🏰 CTF Competitions | 7 |
-| 🎮 Arcade & Gamified Events | 1 |
+| ❓ Uncategorized | 5 |
 
 ## 🏰 CTF Competitions
 
@@ -58,13 +57,6 @@ tags:
   - Tags: `ctf`
   - _Name: BYPASS CTF 2026–27 Qualifiers (an <a href="/ctf/1471">BYPASS CTF</a> event.)<br /> Date: Dec. 26, 2026, 5 a.m. &mdash; 27 Dec. 2026, 17:00 UTC &nbsp;<a href="/event/3548.ics">[add to calendar]</_
 
-## 🎮 Arcade & Gamified Events
-
-- [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
-  - Confidence: 🟡 MEDIUM
-  - Tags: `arcade`
-  - _Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]_
-
 ## ❓ Uncategorized
 
 - [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/)
@@ -86,15 +78,3 @@ tags:
 - [GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware](https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/)
   - Confidence: 🟫 LOW
   - _Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Cod_
-
-- [Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html)
-  - Confidence: 🟫 LOW
-  - _The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (_
-
-- [Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html)
-  - Confidence: 🟫 LOW
-  - _Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.  "T_
-
-- [Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)
-  - Confidence: 🟫 LOW
-  - _A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.  The result sh_
