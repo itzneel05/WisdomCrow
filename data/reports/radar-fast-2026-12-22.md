@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-22
-date: 2026-12-22T13:27:59Z
+date: 2026-12-22T22:44:53Z
 type: radar-report
 report_type: fast
-total_opportunities: 62
+total_opportunities: 64
 tags:
   - radar
   - fast
@@ -13,21 +13,34 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 62
+**Total opportunities:** 64
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 58 |
-| 🎓 Free Certifications | 2 |
+| ❓ Uncategorized | 59 |
+| 🏰 CTF Competitions | 2 |
 | 🎮 Arcade & Gamified Events | 1 |
-| 🏰 CTF Competitions | 1 |
+| 💰 Bug Bounties | 1 |
+| 🎓 Free Certifications | 1 |
 
 ## 🏰 CTF Competitions
 
-- [Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps](https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html)
-  - Confidence: 🟡 MEDIUM
-  - Tags: `ctf`, `india_friendly`
-  - _Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.  The threat leads to the _
+- [FluffyOtterCTF](https://ctftime.org/event/3561)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: FluffyOtterCTF (an <a href="/ctf/1801">fluffyOtterCTF</a> event.)<br /> Date: Feb. 26, 2027, 4 a.m. &mdash; 28 Feb. 2027, 16:00 UTC &nbsp;<a href="/event/3561.ics">[add to calendar]</a><br /> Fo_
+
+- [B3alth Cyber Warfare 2027](https://ctftime.org/event/3560)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: B3alth Cyber Warfare 2027 (an <a href="/ctf/1780">B3S CTF</a> event.)<br /> Date: Feb. 5, 2027, 7 p.m. &mdash; 06 Feb. 2027, 07:00 UTC &nbsp;<a href="/event/3560.ics">[add to calendar]</a><br />_
+
+## 💰 Bug Bounties
+
+- [XSS golfing with AI](https://portswigger.net/research/xss-golfing-with-ai)
+  - Confidence: 🟢 HIGH
+  - Tags: `bug_bounty`
+  - _In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector_
 
 ## 🎓 Free Certifications
 
@@ -35,11 +48,6 @@ tags:
   - Confidence: 🟢 HIGH
   - Tags: `free_cert`, `free_training`, `india_friendly`
   - _(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License._
-
-- [How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)](https://isc.sans.edu/diary/rss/33644)
-  - Confidence: 🟢 HIGH
-  - Tags: `free_cert`, `free_training`
-  - _<p>&#x5b;This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu <a href="http://https://www.sans.edu/cyber-security-programs/bachelors-degree/">BACS</a> program&#_
 
 ## 🎮 Arcade & Gamified Events
 
@@ -49,6 +57,38 @@ tags:
   - _<p>Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system.</p> <p>The post <a href="https://www.securityweek.com/quest-dia_
 
 ## ❓ Uncategorized
+
+- [Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
+  - Confidence: 🟫 LOW
+  - _Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;  According to reports from Ai_
+
+- [New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)
+  - Confidence: 🟫 LOW
+  - _Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even _
+
+- [Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
+  - Confidence: 🟫 LOW
+  - _The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of_
+
+- [USPS confirms cyberattack after 'The Cabal' claims data theft](https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/)
+  - Confidence: 🟫 LOW
+  - _The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from _
+
+- [Vercel removes 9,100 malicious AI skills stealing Windows credentials](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/)
+  - Confidence: 🟫 LOW
+  - _Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam_
+
+- [German police investigate teen behind AI-built Prime Market drug platform](https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/)
+  - Confidence: 🟫 LOW
+  - _German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]_
+
+- [Hackers breach Microsoft Cloud Partner environments at Dicker Data](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/)
+  - Confidence: 🟫 LOW
+  - _Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies_
+
+- [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
+  - Confidence: 🟫 LOW
+  - _Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]_
 
 - [Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
   - Confidence: 🟫 LOW
@@ -253,31 +293,3 @@ tags:
 - [Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
   - Confidence: 🟫 LOW
   - _Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]_
-
-- [FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist](https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html)
-  - Confidence: 🟫 LOW
-  - _The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) act_
-
-- [Your Post-Quantum Migration Needs Five Deadlines](https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html)
-  - Confidence: 🟫 LOW
-  - _Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.  Both moves followed a week of AI-driven cryptography news. On Nov. 30_
-
-- [Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
-  - Confidence: 🟫 LOW
-  - _Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yest_
-
-- [Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
-  - Confidence: 🟫 LOW
-  - _Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.  The campaign is built to install a_
-
-- [Critical Keycloak flaw reportedly exploited to hijack accounts](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/)
-  - Confidence: 🟫 LOW
-  - _A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing_
-
-- [European railway operator Eurostar discloses data breach](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)
-  - Confidence: 🟫 LOW
-  - _Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]_
-
-- [Nestlé data breach exposed information of 1 million accounts](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
-  - Confidence: 🟫 LOW
-  - _Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more th_
