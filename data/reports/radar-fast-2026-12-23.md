@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-23
-date: 2026-12-23T04:43:15Z
+date: 2026-12-23T13:04:31Z
 type: radar-report
 report_type: fast
-total_opportunities: 49
+total_opportunities: 61
 tags:
   - radar
   - fast
@@ -13,12 +13,12 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 49
+**Total opportunities:** 61
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 42 |
-| 🏰 CTF Competitions | 4 |
+| ❓ Uncategorized | 53 |
+| 🏰 CTF Competitions | 5 |
 | 🎓 Free Certifications | 2 |
 | 💰 Bug Bounties | 1 |
 
@@ -38,6 +38,11 @@ tags:
   - Confidence: 🟢 HIGH
   - Tags: `ctf`
   - _Name: B3alth Cyber Warfare 2027 (an <a href="/ctf/1780">B3S CTF</a> event.)<br /> Date: Feb. 5, 2027, 7 p.m. &mdash; 06 Feb. 2027, 07:00 UTC &nbsp;<a href="/event/3560.ics">[add to calendar]</a><br />_
+
+- [Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
+  - Confidence: 🟡 MEDIUM
+  - Tags: `ctf`
+  - _A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.  This includes the website of Khaleej _
 
 - [Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts](https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/)
   - Confidence: 🟡 MEDIUM
@@ -64,6 +69,50 @@ tags:
   - _(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License._
 
 ## ❓ Uncategorized
+
+- [Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html)
+  - Confidence: 🟫 LOW
+  - _Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with the_
+
+- [WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats](https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html)
+  - Confidence: 🟫 LOW
+  - _WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.  The upgrade pairs the existi_
+
+- [Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)
+  - Confidence: 🟫 LOW
+  - _The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident_
+
+- [Why Helpdesk Verification Has to Work Both Ways](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)
+  - Confidence: 🟫 LOW
+  - _A Teams message arrives from "IT Service Desk." Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session t_
+
+- [Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
+  - Confidence: 🟫 LOW
+  - _Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.  It has restricted the access it found, is still seeing_
+
+- [548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
+  - Confidence: 🟫 LOW
+  - _The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.  Among them is a 14-year-old flaw in the TUN network driver that allows an unpr_
+
+- [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
+  - Confidence: 🟫 LOW
+  - _A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated._
+
+- [Wireshark's Process Metadata Capture, (Wed, Dec 23rd)](https://isc.sans.edu/diary/rss/33650)
+  - Confidence: 🟫 LOW
+  - _<p>Wireshark has a new feature: process metadata capture.</p>&#xd;_
+
+- [Man pleads guilty to laundering crypto stolen in $190 million heist](https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/)
+  - Confidence: 🟫 LOW
+  - _A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized fina_
+
+- [ServiceNow warns of AI Platform zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
+  - Confidence: 🟫 LOW
+  - _ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]_
+
+- [Financial services giant Voya discloses data breach affecting advisors](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
+  - Confidence: 🟫 LOW
+  - _American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]_
 
 - [Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/)
   - Confidence: 🟫 LOW
