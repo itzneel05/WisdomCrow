@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-24
-date: 2026-12-24T13:13:13Z
+date: 2026-12-24T22:29:05Z
 type: radar-report
 report_type: fast
-total_opportunities: 40
+total_opportunities: 46
 tags:
   - radar
   - fast
@@ -13,15 +13,21 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 40
+**Total opportunities:** 46
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 35 |
-| 🏰 CTF Competitions | 4 |
+| ❓ Uncategorized | 39 |
+| 🏰 CTF Competitions | 5 |
+| 💰 Bug Bounties | 1 |
 | 🎓 Free Certifications | 1 |
 
 ## 🏰 CTF Competitions
+
+- [idktheCTF 2026 [$40,000 in prizes!]](https://ctftime.org/event/3429)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: idktheCTF 2026 [$40,000 in prizes!] (an <a href="/ctf/1607">idktheCTF</a> event.)<br /> Date: Dec. 26, 2026, 1 a.m. &mdash; 28 Dec. 2026, 04:59 UTC &nbsp;<a href="/event/3429.ics">[add to calend_
 
 - [KnightCTF 2027](https://ctftime.org/event/3562)
   - Confidence: 🟢 HIGH
@@ -43,6 +49,13 @@ tags:
   - Tags: `ctf`
   - _<p>As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional se_
 
+## 💰 Bug Bounties
+
+- [PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+  - Confidence: 🟡 MEDIUM
+  - Tags: `bug_bounty`
+  - _PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi_
+
 ## 🎓 Free Certifications
 
 - [InfraTrust warns of exploited network device flaws, AI-powered attacks](https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/)
@@ -51,6 +64,22 @@ tags:
   - _Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabil_
 
 ## ❓ Uncategorized
+
+- [ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html)
+  - Confidence: 🟫 LOW
+  - _A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.  The people suspected of hijacking a newsroom's confidential tip line seem to have _
+
+- [Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
+  - Confidence: 🟫 LOW
+  - _The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 p_
+
+- [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
+  - Confidence: 🟫 LOW
+  - _KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]_
+
+- [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
+  - Confidence: 🟫 LOW
+  - _Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [._
 
 - [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
   - Confidence: 🟫 LOW
