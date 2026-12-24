@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-24
-date: 2026-12-24T04:49:16Z
+date: 2026-12-24T13:13:13Z
 type: radar-report
 report_type: fast
-total_opportunities: 42
+total_opportunities: 40
 tags:
   - radar
   - fast
@@ -13,25 +13,35 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 42
+**Total opportunities:** 40
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 39 |
-| 🏰 CTF Competitions | 2 |
+| ❓ Uncategorized | 35 |
+| 🏰 CTF Competitions | 4 |
 | 🎓 Free Certifications | 1 |
 
 ## 🏰 CTF Competitions
+
+- [KnightCTF 2027](https://ctftime.org/event/3562)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: KnightCTF 2027 (an <a href="/ctf/721">KnightCTF</a> event.)<br /> Date: Jan. 20, 2027, 3 p.m. &mdash; 21 Jan. 2027, 15:00 UTC &nbsp;<a href="/event/3562.ics">[add to calendar]</a><br /> Format: _
+
+- [RedRoom](https://ctftime.org/event/3564)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: RedRoom (an <a href="/ctf/1804">RedRoom</a> event.)<br /> Date: Dec. 30, 2026, 1 p.m. &mdash; 31 Dec. 2026, 13:00 UTC &nbsp;<a href="/event/3564.ics">[add to calendar]</a><br /> Format: Attack-D_
+
+- [RE:UN10N CTF - Expedition Version](https://ctftime.org/event/3554)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: RE:UN10N CTF - Expedition Version (an <a href="/ctf/1797">RE:UN10N CTF</a> event.)<br /> Date: Dec. 25, 2026, 1 p.m. &mdash; 26 Dec. 2026, 13:00 UTC &nbsp;<a href="/event/3554.ics">[add to calen_
 
 - [Defending against agentic attacks without replacing your security stack](https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/)
   - Confidence: 🟡 MEDIUM
   - Tags: `ctf`
   - _<p>As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional se_
-
-- [Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
-  - Confidence: 🟡 MEDIUM
-  - Tags: `ctf`
-  - _A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.  This includes the website of Khaleej _
 
 ## 🎓 Free Certifications
 
@@ -41,6 +51,34 @@ tags:
   - _Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabil_
 
 ## ❓ Uncategorized
+
+- [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+  - Confidence: 🟫 LOW
+  - _The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilitie_
+
+- [Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
+  - Confidence: 🟫 LOW
+  - _Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.  An attacker wh_
+
+- [Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
+  - Confidence: 🟫 LOW
+  - _Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.  The three critical-severity security flaws are list_
+
+- [Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)
+  - Confidence: 🟫 LOW
+  - _Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. _
+
+- [MongoDB warns of critical flaw enabling admin password resets](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
+  - Confidence: 🟫 LOW
+  - _MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]_
+
+- [Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
+  - Confidence: 🟫 LOW
+  - _Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [_
+
+- [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
+  - Confidence: 🟫 LOW
+  - _Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]_
 
 - [Critical Trellix Vulnerabilities Linked to Zero-Day Attacks](https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/)
   - Confidence: 🟫 LOW
@@ -152,47 +190,3 @@ tags:
 - [Casio says Yotpo breach exposed 1.35 million customer records](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)
   - Confidence: 🟫 LOW
   - _Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]_
-
-- [Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html)
-  - Confidence: 🟫 LOW
-  - _Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with the_
-
-- [WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats](https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html)
-  - Confidence: 🟫 LOW
-  - _WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.  The upgrade pairs the existi_
-
-- [Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)
-  - Confidence: 🟫 LOW
-  - _The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident_
-
-- [Why Helpdesk Verification Has to Work Both Ways](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)
-  - Confidence: 🟫 LOW
-  - _A Teams message arrives from "IT Service Desk." Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session t_
-
-- [Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
-  - Confidence: 🟫 LOW
-  - _Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.  It has restricted the access it found, is still seeing_
-
-- [548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
-  - Confidence: 🟫 LOW
-  - _The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.  Among them is a 14-year-old flaw in the TUN network driver that allows an unpr_
-
-- [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
-  - Confidence: 🟫 LOW
-  - _A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated._
-
-- [Wireshark's Process Metadata Capture, (Wed, Dec 23rd)](https://isc.sans.edu/diary/rss/33650)
-  - Confidence: 🟫 LOW
-  - _<p>Wireshark has a new feature: process metadata capture.</p>&#xd;_
-
-- [Man pleads guilty to laundering crypto stolen in $190 million heist](https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/)
-  - Confidence: 🟫 LOW
-  - _A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized fina_
-
-- [ServiceNow warns of AI Platform zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
-  - Confidence: 🟫 LOW
-  - _ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]_
-
-- [Financial services giant Voya discloses data breach affecting advisors](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
-  - Confidence: 🟫 LOW
-  - _American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]_
