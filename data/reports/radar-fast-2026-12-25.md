@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-25
-date: 2026-12-25T04:33:31Z
+date: 2026-12-25T13:01:27Z
 type: radar-report
 report_type: fast
-total_opportunities: 30
+total_opportunities: 36
 tags:
   - radar
   - fast
@@ -13,11 +13,11 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 30
+**Total opportunities:** 36
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 24 |
+| ❓ Uncategorized | 30 |
 | 🏰 CTF Competitions | 5 |
 | 💰 Bug Bounties | 1 |
 
@@ -56,6 +56,30 @@ tags:
   - _PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi_
 
 ## ❓ Uncategorized
+
+- [Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
+  - Confidence: 🟫 LOW
+  - _Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.  The modification, which orig_
+
+- [Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
+  - Confidence: 🟫 LOW
+  - _A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host f_
+
+- [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
+  - Confidence: 🟫 LOW
+  - _A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r_
+
+- [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
+  - Confidence: 🟫 LOW
+  - _An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.  The result_
+
+- [Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
+  - Confidence: 🟫 LOW
+  - _Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in _
+
+- [Wireshark's Distribution Feature, (Fri, Dec 25th)](https://isc.sans.edu/diary/rss/33654)
+  - Confidence: 🟫 LOW
+  - _<p>Wireshark has a new, nifty feature: distribution statistics.</p>&#xd;_
 
 - [Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner](https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/)
   - Confidence: 🟫 LOW
