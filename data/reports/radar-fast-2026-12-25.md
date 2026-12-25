@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-25
-date: 2026-12-25T13:01:27Z
+date: 2026-12-25T22:28:25Z
 type: radar-report
 report_type: fast
-total_opportunities: 36
+total_opportunities: 30
 tags:
   - radar
   - fast
@@ -13,40 +13,35 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 36
+**Total opportunities:** 30
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 30 |
-| 🏰 CTF Competitions | 5 |
+| ❓ Uncategorized | 25 |
+| 🏰 CTF Competitions | 4 |
 | 💰 Bug Bounties | 1 |
 
 ## 🏰 CTF Competitions
+
+- [VolgaCTF 2027 Qualifier](https://ctftime.org/event/3565)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: VolgaCTF 2027 Qualifier (an <a href="/ctf/52">VolgaCTF Qualifier</a> event.)<br /> Date: March 27, 2027, 1 p.m. &mdash; 28 March 2027, 13:00 UTC &nbsp;<a href="/event/3565.ics">[add to calendar]_
+
+- [HackYCTF 2027](https://ctftime.org/event/3563)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: HackYCTF 2027 (an <a href="/ctf/1806">HACKYCTF</a> event.)<br /> Date: Feb. 20, 2027, 1 a.m. &mdash; 21 Feb. 2027, 01:00 UTC &nbsp;<a href="/event/3563.ics">[add to calendar]</a><br /> Format: J_
+
+- [LNMHACKS CTF 2027](https://ctftime.org/event/3496)
+  - Confidence: 🟢 HIGH
+  - Tags: `ctf`
+  - _Name: LNMHACKS CTF 2027 (an <a href="/ctf/1474">LNMHacks CTF</a> event.)<br /> Date: Jan. 22, 2027, midnight &mdash; 24 Jan. 2027, 00:00 UTC &nbsp;<a href="/event/3496.ics">[add to calendar]</a><br />_
 
 - [THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes](https://ctftime.org/event/3511)
   - Confidence: 🟢 HIGH
   - Tags: `ctf`
   - _Name: THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes (an <a href="/ctf/1766">THE FINAL EXPLOIT CTF</a> event.)<br /> Date: Dec. 29, 2026, noon &mdash; 31 Dec. 2026, 12:00 UTC &nbsp;<a href="/eve_
-
-- [idktheCTF 2026 [$40,000 in prizes!]](https://ctftime.org/event/3429)
-  - Confidence: 🟢 HIGH
-  - Tags: `ctf`
-  - _Name: idktheCTF 2026 [$40,000 in prizes!] (an <a href="/ctf/1607">idktheCTF</a> event.)<br /> Date: Dec. 26, 2026, 1 a.m. &mdash; 28 Dec. 2026, 04:59 UTC &nbsp;<a href="/event/3429.ics">[add to calend_
-
-- [KnightCTF 2027](https://ctftime.org/event/3562)
-  - Confidence: 🟢 HIGH
-  - Tags: `ctf`
-  - _Name: KnightCTF 2027 (an <a href="/ctf/721">KnightCTF</a> event.)<br /> Date: Jan. 20, 2027, 3 p.m. &mdash; 21 Jan. 2027, 15:00 UTC &nbsp;<a href="/event/3562.ics">[add to calendar]</a><br /> Format: _
-
-- [RedRoom](https://ctftime.org/event/3564)
-  - Confidence: 🟢 HIGH
-  - Tags: `ctf`
-  - _Name: RedRoom (an <a href="/ctf/1804">RedRoom</a> event.)<br /> Date: Dec. 30, 2026, 1 p.m. &mdash; 31 Dec. 2026, 13:00 UTC &nbsp;<a href="/event/3564.ics">[add to calendar]</a><br /> Format: Attack-D_
-
-- [RE:UN10N CTF - Expedition Version](https://ctftime.org/event/3554)
-  - Confidence: 🟢 HIGH
-  - Tags: `ctf`
-  - _Name: RE:UN10N CTF - Expedition Version (an <a href="/ctf/1797">RE:UN10N CTF</a> event.)<br /> Date: Dec. 25, 2026, 1 p.m. &mdash; 26 Dec. 2026, 13:00 UTC &nbsp;<a href="/event/3554.ics">[add to calen_
 
 ## 💰 Bug Bounties
 
@@ -56,6 +51,22 @@ tags:
   - _PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi_
 
 ## ❓ Uncategorized
+
+- [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
+  - Confidence: 🟫 LOW
+  - _Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.  The attack goes through the database management_
+
+- [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
+  - Confidence: 🟫 LOW
+  - _Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.  It called the loss "a small amount" of corporate cash and said the_
+
+- [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
+  - Confidence: 🟫 LOW
+  - _Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target Wo_
+
+- [Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
+  - Confidence: 🟫 LOW
+  - _Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [_
 
 - [Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
   - Confidence: 🟫 LOW
@@ -140,39 +151,3 @@ tags:
 - [Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
   - Confidence: 🟫 LOW
   - _The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 p_
-
-- [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
-  - Confidence: 🟫 LOW
-  - _KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]_
-
-- [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
-  - Confidence: 🟫 LOW
-  - _Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [._
-
-- [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
-  - Confidence: 🟫 LOW
-  - _The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilitie_
-
-- [Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
-  - Confidence: 🟫 LOW
-  - _Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.  An attacker wh_
-
-- [Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
-  - Confidence: 🟫 LOW
-  - _Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.  The three critical-severity security flaws are list_
-
-- [Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)
-  - Confidence: 🟫 LOW
-  - _Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. _
-
-- [MongoDB warns of critical flaw enabling admin password resets](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
-  - Confidence: 🟫 LOW
-  - _MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]_
-
-- [Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
-  - Confidence: 🟫 LOW
-  - _Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [_
-
-- [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
-  - Confidence: 🟫 LOW
-  - _Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]_
