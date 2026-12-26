@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-26
-date: 2026-12-26T04:31:27Z
+date: 2026-12-26T12:24:11Z
 type: radar-report
 report_type: fast
-total_opportunities: 17
+total_opportunities: 19
 tags:
   - radar
   - fast
@@ -13,12 +13,13 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 17
+**Total opportunities:** 19
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 13 |
-| 🏰 CTF Competitions | 4 |
+| ❓ Uncategorized | 15 |
+| 🏰 CTF Competitions | 3 |
+| 💰 Bug Bounties | 1 |
 
 ## 🏰 CTF Competitions
 
@@ -37,12 +38,22 @@ tags:
   - Tags: `ctf`
   - _Name: LNMHACKS CTF 2027 (an <a href="/ctf/1474">LNMHacks CTF</a> event.)<br /> Date: Jan. 22, 2027, midnight &mdash; 24 Jan. 2027, 00:00 UTC &nbsp;<a href="/event/3496.ics">[add to calendar]</a><br />_
 
-- [THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes](https://ctftime.org/event/3511)
+## 💰 Bug Bounties
+
+- [Intigriti Bug Bytes #243 - December 2026 🚀](https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026)
   - Confidence: 🟢 HIGH
-  - Tags: `ctf`
-  - _Name: THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes (an <a href="/ctf/1766">THE FINAL EXPLOIT CTF</a> event.)<br /> Date: Dec. 29, 2026, noon &mdash; 31 Dec. 2026, 12:00 UTC &nbsp;<a href="/eve_
+  - Tags: `bug_bounty`, `cash_prize`
+  - _Welcome to the last edition of Bug Bytes for 2026! In this month's issue, we'll be featuring: Pre-auth RCE in IIS from a single GET request Turning documented CDN features into platform-wide XSS A 0-c_
 
 ## ❓ Uncategorized
+
+- [WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
+  - Confidence: 🟫 LOW
+  - _Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to li_
+
+- [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
+  - Confidence: 🟫 LOW
+  - _Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers_
 
 - [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
   - Confidence: 🟫 LOW
