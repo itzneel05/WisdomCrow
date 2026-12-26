@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-26
-date: 2026-12-26T12:24:11Z
+date: 2026-12-26T21:22:40Z
 type: radar-report
 report_type: fast
-total_opportunities: 19
+total_opportunities: 16
 tags:
   - radar
   - fast
@@ -13,12 +13,12 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 19
+**Total opportunities:** 16
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 15 |
-| 🏰 CTF Competitions | 3 |
+| ❓ Uncategorized | 11 |
+| 🏰 CTF Competitions | 4 |
 | 💰 Bug Bounties | 1 |
 
 ## 🏰 CTF Competitions
@@ -38,6 +38,11 @@ tags:
   - Tags: `ctf`
   - _Name: LNMHACKS CTF 2027 (an <a href="/ctf/1474">LNMHacks CTF</a> event.)<br /> Date: Jan. 22, 2027, midnight &mdash; 24 Jan. 2027, 00:00 UTC &nbsp;<a href="/event/3496.ics">[add to calendar]</a><br />_
 
+- [Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
+  - Confidence: 🟡 MEDIUM
+  - Tags: `ctf`, `india_friendly`
+  - _Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicio_
+
 ## 💰 Bug Bounties
 
 - [Intigriti Bug Bytes #243 - December 2026 🚀](https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026)
@@ -46,6 +51,14 @@ tags:
   - _Welcome to the last edition of Bug Bytes for 2026! In this month's issue, we'll be featuring: Pre-auth RCE in IIS from a single GET request Turning documented CDN features into platform-wide XSS A 0-c_
 
 ## ❓ Uncategorized
+
+- [Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)
+  - Confidence: 🟫 LOW
+  - _Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support f_
+
+- [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
+  - Confidence: 🟫 LOW
+  - _Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]_
 
 - [WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
   - Confidence: 🟫 LOW
@@ -82,27 +95,3 @@ tags:
 - [Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
   - Confidence: 🟫 LOW
   - _Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [_
-
-- [Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
-  - Confidence: 🟫 LOW
-  - _Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.  The modification, which orig_
-
-- [Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
-  - Confidence: 🟫 LOW
-  - _A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host f_
-
-- [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
-  - Confidence: 🟫 LOW
-  - _A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r_
-
-- [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
-  - Confidence: 🟫 LOW
-  - _An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.  The result_
-
-- [Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
-  - Confidence: 🟫 LOW
-  - _Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in _
-
-- [Wireshark's Distribution Feature, (Fri, Dec 25th)](https://isc.sans.edu/diary/rss/33654)
-  - Confidence: 🟫 LOW
-  - _<p>Wireshark has a new, nifty feature: distribution statistics.</p>&#xd;_
