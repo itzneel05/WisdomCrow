@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-29
-date: 2026-12-29T01:29:24Z
+date: 2026-12-29T14:31:36Z
 type: radar-report
 report_type: fast
-total_opportunities: 19
+total_opportunities: 50
 tags:
   - radar
   - fast
@@ -13,13 +13,153 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 19
+**Total opportunities:** 50
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 19 |
+| ❓ Uncategorized | 47 |
+| 💰 Bug Bounties | 1 |
+| 🏰 CTF Competitions | 1 |
+| 🎓 Free Certifications | 1 |
+
+## 🏰 CTF Competitions
+
+- [⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
+  - Confidence: 🟡 MEDIUM
+  - Tags: `ctf`
+  - _Cover up the first half of a few stories this week and try to guess how the attackers got in.  Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the t_
+
+## 💰 Bug Bounties
+
+- [aels/redcat](https://github.com/aels/redcat)
+  - Confidence: 🟢 HIGH
+  - Tags: `bug_bounty`, `india_friendly`
+  - _Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For authorized security testing only._
+
+## 🎓 Free Certifications
+
+- [Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)](https://isc.sans.edu/diary/rss/33658)
+  - Confidence: 🟢 HIGH
+  - Tags: `free_cert`, `free_training`
+  - _<p>&#x5b;This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu <a href="https://www.sans.edu/cyber-security-programs/bachelors-degree/">BACS</a> program&#x5d;</p>&#xd;_
 
 ## ❓ Uncategorized
+
+- [mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server](https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html)
+  - Confidence: 🟫 LOW
+  - _Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of at_
+
+- [Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens](https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html)
+  - Confidence: 🟫 LOW
+  - _Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security comp_
+
+- [What Happens When Security Teams Give AI a Goal Instead of a Task](https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html)
+  - Confidence: 🟫 LOW
+  - _At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes late_
+
+- [PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution](https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html)
+  - Confidence: 🟫 LOW
+  - _PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said._
+
+- [Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation](https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html)
+  - Confidence: 🟫 LOW
+  - _An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.  The theft affect_
+
+- [Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One](https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html)
+  - Confidence: 🟫 LOW
+  - _Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.  A test build released on Sunday s_
+
+- [Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html)
+  - Confidence: 🟫 LOW
+  - _Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.  "Exploitation of the _
+
+- [Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
+  - Confidence: 🟫 LOW
+  - _A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.  The vulnerability, tracked as CVE-2026_
+
+- [CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html)
+  - Confidence: 🟫 LOW
+  - _The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances_
+
+- [A Defensive Framework to Mitigate Agentic Attacks](https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html)
+  - Confidence: 🟫 LOW
+  - _The intrusion attack no longer needs a person  Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents sc_
+
+- [Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
+  - Confidence: 🟫 LOW
+  - _Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.  The vulnerability, which does n_
+
+- [New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
+  - Confidence: 🟫 LOW
+  - _A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated _
+
+- [Citrix discloses breach, urges customers to rotate credentials](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/)
+  - Confidence: 🟫 LOW
+  - _Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]_
+
+- [CISA confirms SonicWall auth bypass now exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/)
+  - Confidence: 🟫 LOW
+  - _The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies_
+
+- [Microsoft Defender fails to block malicious sites on iPhones](https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/)
+  - Confidence: 🟫 LOW
+  - _Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]_
+
+- [Red Hat takes Ansible Galaxy offline following security breach](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/)
+  - Confidence: 🟫 LOW
+  - _Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]_
+
+- [Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026](https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/)
+  - Confidence: 🟫 LOW
+  - _<p>Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.</p> <p>The post <a href="https://www.securityweek.com/canadian-tel_
+
+- [PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks](https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/)
+  - Confidence: 🟫 LOW
+  - _<p>PaperCut recommends disconnecting servers from the internet until patches are released on December 28.</p> <p>The post <a href="https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai_
+
+- [Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns](https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/)
+  - Confidence: 🟫 LOW
+  - _<p>The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.</p> <p>The post <a href="https://www.securityweek.com/dutch-court-bans-s_
+
+- [Blackboard Breach Triggers Global Learning Platform Outage](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/)
+  - Confidence: 🟫 LOW
+  - _<p>The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.</p> <p>The post <a href="https://www.securityweek.c_
+
+- [UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack](https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/)
+  - Confidence: 🟫 LOW
+  - _<p>The company said “limited information” about some customers was accessed and that affected users were told by email.</p> <p>The post <a href="https://www.securityweek.com/uk-telecommunications-comp_
+
+- [Mistral AI Discloses Security Breach Affecting Vibe Users](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/)
+  - Confidence: 🟫 LOW
+  - _<p>An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.</p> <p>The post <a href="https://www.securityweek.com/mistral-ai-_
+
+- [Backdoor in Debian Linux](https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html)
+  - Confidence: 🟫 LOW
+  - _<p>Google just discovered a <a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">backdoor</a> in Debian Linux:</p> <blockquote><p>During an audit of Debian packages, we discovered a bac_
+
+- [The old data you delete today could be what AI needs tomorrow](https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/)
+  - Confidence: 🟫 LOW
+  - _<p>Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That&#8217;s what technology leaders around the world told Seagate when the stora_
+
+- [CISOs on when to trust AI, which flaws need fixing first and where money should go](https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/)
+  - Confidence: 🟫 LOW
+  - _<p>In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expandi_
+
+- [Companies give AI agents human-level access, often without a key security control](https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/)
+  - Confidence: 🟫 LOW
+  - _<p>Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace a_
+
+- [Free open-source scanner finds AWS roles that can make themselves admin](https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/)
+  - Confidence: 🟫 LOW
+  - _<p>Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an accou_
+
+- [Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?](https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation)
+  - Confidence: 🟫 LOW
+  - _A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals._
+
+- [A Tour of Hacktivism in the United States](https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states)
+  - Confidence: 🟫 LOW
+  - _Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it._
 
 - [Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic](https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html)
   - Confidence: 🟫 LOW
@@ -92,7 +232,3 @@ tags:
 - [Anthropic removes Claude app system scanner after backlash](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/)
   - Confidence: 🟫 LOW
   - _Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]_
-
-- [Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html)
-  - Confidence: 🟫 LOW
-  - _Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.  The _
