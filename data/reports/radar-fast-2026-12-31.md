@@ -1,9 +1,9 @@
 ---
 title: WisdomCrow Fast Report - 2026-12-31
-date: 2026-12-31T13:53:09Z
+date: 2026-12-31T23:08:37Z
 type: radar-report
 report_type: fast
-total_opportunities: 27
+total_opportunities: 32
 tags:
   - radar
   - fast
@@ -13,11 +13,11 @@ tags:
 
 ## Summary
 
-**Total opportunities:** 27
+**Total opportunities:** 32
 
 | Category | Count |
 |----------|-------|
-| ❓ Uncategorized | 26 |
+| ❓ Uncategorized | 31 |
 | 🎓 Free Certifications | 1 |
 
 ## 🎓 Free Certifications
@@ -28,6 +28,26 @@ tags:
   - _<p>As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the <a href="https://SANS.edu">SANS.edu</a> college will end at the end of_
 
 ## ❓ Uncategorized
+
+- [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
+  - Confidence: 🟫 LOW
+  - _ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.  According to the virtual n_
+
+- [Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
+  - Confidence: 🟫 LOW
+  - _Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]_
+
+- [Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
+  - Confidence: 🟫 LOW
+  - _Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]_
+
+- [Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
+  - Confidence: 🟫 LOW
+  - _Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]_
+
+- [Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/)
+  - Confidence: 🟫 LOW
+  - _Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intellige_
 
 - [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
   - Confidence: 🟫 LOW
